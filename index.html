@@ -1,0 +1,203 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>[Название] — мужской барбершоп</title>
+<meta name="description" content="Мужская стрижка, борода, укладка. Запись онлайн и в Telegram.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Onest:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#171716;--bg2:#1f1f1d;--tx:#eceae4;--mu:#9c9992;--ac:#c9a24b;--ln:#34332f;--s1:8px;--s2:16px;--s3:24px;--s5:40px;--s8:64px;--s12:96px}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth}
+body{font:400 16px/1.5 Onest,system-ui,sans-serif;background:var(--bg);color:var(--tx);-webkit-font-smoothing:antialiased}
+a{color:inherit}
+:focus-visible{outline:2px solid var(--ac);outline-offset:4px}
+.w{max-width:1200px;margin:0 auto;padding:0 var(--s3)}
+section{padding:var(--s8) 0}
+section.alt{background:var(--bg2)}
+h1,h2{font-weight:800;line-height:1.02;letter-spacing:-.02em}
+h2{font-size:clamp(32px,6vw,56px);margin-bottom:var(--s5)}
+h2 small{display:block;font:400 16px/1.5 Onest;letter-spacing:0;color:var(--mu);margin-top:var(--s1)}
+.btn{display:inline-block;background:var(--ac);color:#171716;font-weight:600;text-decoration:none;padding:16px 32px;border:0;font:600 16px Onest;cursor:pointer}
+.btn:hover{filter:brightness(1.08)}
+.btn.line{background:none;color:var(--tx);box-shadow:inset 0 0 0 1px var(--ln)}
+.btn[disabled]{opacity:.4;cursor:not-allowed}
+.ph{background:#2a2a27;color:#6f6c66;display:flex;align-items:center;justify-content:center;font-size:14px;text-align:center}
+/* hero */
+.top{display:flex;justify-content:space-between;padding:var(--s3) 0;font-size:14px;color:var(--mu)}
+.hero{min-height:calc(100svh - 72px);display:flex;flex-direction:column;justify-content:space-between;padding:0 0 var(--s3)}
+.hero .main{padding:var(--s8) 0}
+.hero h1{font-size:clamp(56px,17vw,176px);text-transform:uppercase;overflow-wrap:anywhere}
+.hero .dist{font-size:20px;color:var(--mu);margin-top:var(--s3)}
+.price{display:flex;align-items:baseline;gap:var(--s2);margin:var(--s5) 0 var(--s3);padding-top:var(--s3);border-top:2px solid var(--ac);max-width:480px}
+.price b{font-size:clamp(40px,10vw,72px);font-weight:800;line-height:1}
+.price span{color:var(--mu)}
+.hero .open{font-size:14px;color:var(--mu);margin-top:var(--s5)}
+.hero .side{display:none}
+/* services */
+.row{display:grid;grid-template-columns:1fr auto;gap:var(--s1) var(--s2);padding:var(--s2) 0;border-bottom:1px solid var(--ln);align-items:baseline}
+.row:first-child{border-top:1px solid var(--ln)}
+.row h3{font-size:20px;font-weight:600}
+.row p{grid-column:1;color:var(--mu);font-size:14px}
+.row .t{color:var(--mu);font-size:14px;grid-column:1}
+.row .p{grid-row:1;grid-column:2;font-size:20px;font-weight:600;color:var(--ac);white-space:nowrap}
+/* masters */
+.ms{display:grid;gap:var(--s5)}
+.m .ph{aspect-ratio:4/5;margin-bottom:var(--s2)}
+.m h3{font-size:24px;font-weight:800}
+.m p{color:var(--mu);margin:4px 0 var(--s2)}
+.m a{font-weight:600;color:var(--ac);text-underline-offset:6px}
+/* gallery */
+.g{display:flex;gap:var(--s1);overflow-x:auto;scroll-snap-type:x mandatory;margin:0 calc(var(--s3)*-1);padding:0 var(--s3)}
+.g .ph{flex:0 0 72%;aspect-ratio:4/5;scroll-snap-align:start}
+/* reviews */
+.rt{display:flex;align-items:baseline;gap:var(--s2);margin-bottom:var(--s5)}
+.rt b{font-size:72px;font-weight:800;line-height:1;color:var(--ac)}
+.rt span{color:var(--mu)}
+.rv{display:grid;gap:var(--s5)}
+.rv blockquote{font-size:20px;line-height:1.4;max-width:560px}
+.rv cite{display:block;font-style:normal;color:var(--mu);font-size:14px;margin-top:var(--s1)}
+/* where */
+.wh{display:grid;gap:var(--s5)}
+.wh dl{display:grid;gap:var(--s3)}
+.wh dt{color:var(--mu);font-size:14px}
+.wh dd{font-size:20px}
+.map{aspect-ratio:4/3}
+/* form */
+.bk{display:grid;gap:var(--s5)}
+form{display:grid;gap:var(--s2);max-width:480px}
+label.f{display:grid;gap:var(--s1);font-size:14px;color:var(--mu)}
+input[type=text],input[type=tel]{background:var(--bg);border:1px solid var(--ln);color:var(--tx);font:400 18px Onest;padding:16px;width:100%;border-radius:0}
+input:focus{border-color:var(--ac);outline:0}
+.c{display:flex;gap:12px;font-size:14px;color:var(--mu);align-items:flex-start}
+.c input{margin-top:4px;accent-color:var(--ac);width:20px;height:20px;flex:none}
+#st{min-height:24px;font-size:14px}
+.hp{position:absolute;left:-9999px}
+footer{padding:var(--s5) 0;color:var(--mu);font-size:14px;border-top:1px solid var(--ln)}
+footer .w{display:flex;flex-wrap:wrap;gap:var(--s2) var(--s5);justify-content:space-between}
+@media(min-width:768px){
+section{padding:var(--s12) 0}
+.ms{grid-template-columns:repeat(3,1fr)}
+.row{grid-template-columns:1fr 120px 120px;padding:var(--s3) 0}
+.row p{grid-column:1}.row .t{grid-column:2;grid-row:1;text-align:right}.row .p{grid-column:3;text-align:right}
+.g{display:grid;grid-template-columns:repeat(3,1fr);overflow:visible;margin:0;padding:0}
+.g .ph{aspect-ratio:1}.g .ph:nth-child(1),.g .ph:nth-child(6){grid-row:span 2;aspect-ratio:auto}
+.rv{grid-template-columns:repeat(3,1fr)}
+.wh,.bk{grid-template-columns:1fr 1fr;gap:var(--s8)}
+.hero{flex-direction:column}
+.hero .row2{display:grid;grid-template-columns:1.4fr 1fr;gap:var(--s8);align-items:end}
+.hero .side{display:flex;aspect-ratio:3/4;max-height:56vh}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<div class="w">
+<header class="top"><span data-k="addr"></span><a href="#" data-k="phone" data-href="tel"></a></header>
+<div class="hero">
+ <div class="row2">
+  <div class="main">
+   <h1 data-k="name"></h1>
+   <p class="dist">Мужской барбершоп, <span data-k="district"></span></p>
+   <div class="price"><b><span data-k="price"></span></b><span>стрижка</span></div>
+   <a class="btn" href="#zapis">Записаться</a>
+  </div>
+  <div class="ph side">Фото мастера у кресла, 3:4</div>
+ </div>
+ <p class="open" data-k="hours"></p>
+</div>
+</div>
+
+<section class="alt" id="uslugi"><div class="w">
+<h2>Услуги и цены<small>Время указано с учётом консультации</small></h2>
+<div>
+<div class="row"><h3>Мужская стрижка</h3><span class="t">60 мин</span><span class="p">1 800 ₽</span><p>Машинка и ножницы, мытьё, укладка</p></div>
+<div class="row"><h3>Стрижка под машинку</h3><span class="t">30 мин</span><span class="p">1 200 ₽</span><p>Одна насадка или фейд</p></div>
+<div class="row"><h3>Оформление бороды</h3><span class="t">40 мин</span><span class="p">1 200 ₽</span><p>Форма, контур, уход маслом</p></div>
+<div class="row"><h3>Стрижка и борода</h3><span class="t">90 мин</span><span class="p">2 700 ₽</span><p>Комплекс со скидкой 300 ₽</p></div>
+<div class="row"><h3>Королевское бритьё</h3><span class="t">45 мин</span><span class="p">1 500 ₽</span><p>Опасная бритва, горячее полотенце</p></div>
+<div class="row"><h3>Детская стрижка до 12 лет</h3><span class="t">45 мин</span><span class="p">1 300 ₽</span><p>Без очереди по записи</p></div>
+</div>
+</div></section>
+
+<section id="mastera"><div class="w">
+<h2>Мастера<small>Выберите того, к кому хотите, и запишитесь сразу к нему</small></h2>
+<div class="ms">
+<article class="m"><div class="ph">Портрет мастера, 4:5</div><h3>Артём</h3><p>Классика и фейд, стаж 9 лет</p><a href="#zapis" data-master="Артём">Записаться к Артёму</a></article>
+<article class="m"><div class="ph">Портрет мастера, 4:5</div><h3>Руслан</h3><p>Борода и бритьё, стаж 6 лет</p><a href="#zapis" data-master="Руслан">Записаться к Руслану</a></article>
+<article class="m"><div class="ph">Портрет мастера, 4:5</div><h3>Даниил</h3><p>Современные стрижки, стаж 4 года</p><a href="#zapis" data-master="Даниил">Записаться к Даниилу</a></article>
+</div>
+</div></section>
+
+<section class="alt" id="raboty"><div class="w">
+<h2>Работы<small>Все фото сделаны в нашем зале без обработки</small></h2>
+<div class="g">
+<div class="ph">Фото работы 1</div><div class="ph">Фото работы 2</div><div class="ph">Фото работы 3</div>
+<div class="ph">Фото работы 4</div><div class="ph">Фото работы 5</div><div class="ph">Фото работы 6</div>
+<div class="ph">Фото работы 7</div><div class="ph">Фото работы 8</div><div class="ph">Фото работы 9</div>
+</div>
+</div></section>
+
+<section id="otzyvy"><div class="w">
+<h2>Отзывы</h2>
+<div class="rt"><b>4,9</b><span>на Яндекс Картах, 214 оценок<br><a href="#" data-k="maps">Все отзывы на Яндекс Картах</a></span></div>
+<div class="rv">
+<blockquote>«Хожу к Артёму третий год. Стрижка держит форму месяц, запись всегда вовремя.»<cite>Михаил</cite></blockquote>
+<blockquote>«Первый раз попробовал бритьё опасной бритвой. Теперь только так, без раздражения.»<cite>Игорь</cite></blockquote>
+<blockquote>«Пришёл с сыном, обоих постригли за полтора часа. Спокойно, без суеты.»<cite>Антон</cite></blockquote>
+</div>
+</div></section>
+
+<section class="alt" id="adres"><div class="w">
+<h2>Как добраться</h2>
+<div class="wh">
+<dl>
+<div><dt>Адрес</dt><dd data-k="addr"></dd></div>
+<div><dt>Как пройти</dt><dd>5 минут пешком от станции метро, вход со двора, синяя дверь</dd></div>
+<div><dt>Часы работы</dt><dd data-k="hours"></dd></div>
+<div><a class="btn line" href="#" data-k="maps">Построить маршрут</a></div>
+</dl>
+<div class="ph map">Карта, 4:3</div>
+</div>
+</div></section>
+
+<section id="zapis"><div class="w bk">
+<div><h2>Запись<small>Оставьте имя и телефон, перезвоним в течение 15 минут в рабочее время</small></h2>
+<a class="btn line" href="#" data-k="tg">Написать в Telegram</a></div>
+<form id="f" novalidate>
+<label class="f">Имя<input type="text" name="name" autocomplete="given-name" required></label>
+<label class="f">Телефон<input type="tel" name="phone" autocomplete="tel" placeholder="+7 900 000-00-00" required></label>
+<input class="hp" type="text" name="site" tabindex="-1" autocomplete="off" aria-hidden="true">
+<input type="hidden" name="master" value="">
+<label class="c"><input type="checkbox" id="ok"><span>Я согласен на обработку персональных данных в соответствии с <a href="/privacy.html">политикой конфиденциальности</a></span></label>
+<button class="btn" id="go" disabled>Записаться</button>
+<p id="st" role="status"></p>
+</form>
+</div></section>
+
+<footer><div class="w"><span>© <span data-k="name"></span>, 2026</span><a href="/privacy.html">Политика конфиденциальности</a><span data-k="phone"></span></div></footer>
+
+<script>
+// Данные барбершопа: заменить позже
+const C={name:'[Название]',district:'[Район], [Город]',price:'1 800 ₽',phone:'+7 900 000-00-00',addr:'[Улица, дом], [Город]',hours:'Ежедневно с 10:00 до 21:00',tg:'https://t.me/username',maps:'https://yandex.ru/maps/'};
+document.querySelectorAll('[data-k]').forEach(e=>{const v=C[e.dataset.k];if(e.tagName==='A'){e.href=e.dataset.href==='tel'?'tel:'+v.replace(/[^+\d]/g,''):v;if(e.dataset.href==='tel'||e.dataset.k==='phone')e.textContent=v}else e.textContent=v});
+const f=document.getElementById('f'),ok=document.getElementById('ok'),go=document.getElementById('go'),st=document.getElementById('st');
+document.querySelectorAll('[data-master]').forEach(a=>a.onclick=()=>{f.master.value=a.dataset.master});
+ok.onchange=()=>go.disabled=!ok.checked;
+f.onsubmit=async e=>{
+ e.preventDefault();
+ const d=Object.fromEntries(new FormData(f));
+ if(d.name.trim().length<2||d.phone.replace(/\D/g,'').length<10){st.textContent='Проверьте имя и телефон: нужно минимум 10 цифр.';return}
+ go.disabled=true;st.textContent='Отправляем...';
+ try{
+  const r=await fetch('/api/lead',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(d)});
+  if(!r.ok)throw 0;
+  f.reset();st.textContent='Заявка отправлена. Мы свяжемся с вами в ближайшее время.';
+ }catch(_){st.textContent='Не удалось отправить. Позвоните нам или напишите в Telegram.';go.disabled=!ok.checked}
+};
+</script>
+</body>
+</html>
